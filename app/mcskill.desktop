@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=McSkill Touch
+Comment=Лаунчер McSkill и Minecraft Java Edition
+Exec=python3 session.py
+Icon=icon.png
+Terminal=false
+X-Lomiri-Touch=true
+X-Lomiri-Supported-Orientations=landscape;invertedLandscape;
+X-Lomiri-Rotates-Window-Contents=false
